@@ -83,7 +83,7 @@ Download tar.gz __installation__ file for "__x64 Linux__".
 
     __d__. Assuming you registered already to Gurobi portal. Now it's time to REQUEST the license. From the [video](https://www.youtube.com/watch?v=OYuOKXPJ5PI) link we shared ; check carefully from __2:15 mins__ to get through the license key collection and pasting process to bash cmd.
 
-    __e__. !!! __WARNING: You have to be connected to your University Network via direct network connection or vide VPN.__ otherwise the __gurobigetkey__ doesn't hget connected to the license server.
+    __e__. !!! __WARNING: You have to be connected to your University Network via direct network connection or vide VPN.__ otherwise the __gurobigetkey__ doesn't connect to the license server.
 
 * Step __iv__. Now the final punch to the bash cmd fun :D 
 ```
