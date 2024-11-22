@@ -15,3 +15,12 @@ conda env update -f env/environment.yaml
 ```
 conda install -c bioconda -c conda-forge snakemake
 ```
+
+some quick codes to get graphs about our snakemake workflow : 
+
+```
+snakemake --dag | dot -Tpng -o docs/dag.png
+snakemake --filegraph | dot -Tpng -o docs/filegraph.png
+snakemake --rulegraph | dot -Tpng -o docs/rulegraph.png
+```
+
