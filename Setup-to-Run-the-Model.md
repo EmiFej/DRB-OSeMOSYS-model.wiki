@@ -9,6 +9,7 @@
 ```
 conda create --n drb_osemosys python=3.12
 conda env update -f env/environment.yaml
+pip install otoole
 ```
 
 # 2. Workflow Tool
