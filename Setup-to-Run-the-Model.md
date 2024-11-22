@@ -18,7 +18,7 @@ conda env update -f env/environment.yaml
 conda install -c bioconda -c conda-forge snakemake
 ```
 
-some quick codes to get graphs about our snakemake workflow : 
+Some quick codes to get graphs about our snakemake workflow : 
 
 ```
 snakemake --dag | dot -Tpng -o docs/dag.png
@@ -39,7 +39,7 @@ conda install -c conda-forge glpk
 
 ## __Gurobi__ (free academic license)
 
-We will use this solver to write solve our Liner Programming (LP) problem (file).
+We will use this solver to write and solve our Linear Programming (LP) problem (file).
 
 ### Installation:
 >(free license for academic purposes, you need an academic official email id to request a license)
@@ -51,7 +51,7 @@ The installation process is adopted from this [video](https://www.youtube.com/wa
 Download tar.gz __installation__ file for "__x64 Linux__".
 * Step __iii__: Lets do fun (!!??) stuff with bash cmd \.
   
-    __a__. open bash and move the tar.gz file to _/opt_ directory. Assuming your donwloaded installer file saved to "_Downloads_" and the name of the file is "_gurobi11.0.0_linux64.tar.gz_"
+    __a__. open bash and move the tar.gz file to _/opt_ directory. Assuming your downloaded installer file saved to "_Downloads_" and the name of the file is "_gurobi11.0.0_linux64.tar.gz_"
 
     ```
     sudo mv ~/Downloads/gurobi11.0.0_linux64.tar.gz /opt
@@ -77,9 +77,9 @@ Download tar.gz __installation__ file for "__x64 Linux__".
     export LD_LIBRARY_PATH=$GUROBI_HOME/lib:"$LD_LIBRARY_PATH"
     ```
 
-    In order for the __environment variables to be set persistently__, __add the three export commands__ above to your ~/.bashrc file (or equivalent).
+    For the __environment variables to be set persistently__, __add the three export commands__ above to your ~/.bashrc file (or equivalent).
    
-    Now you are ready to set-up the license file !
+    Now you are ready to set up the license file!
 
     __d__. Assuming you registered already to Gurobi portal. Now it's time to REQUEST the license. From the [video](https://www.youtube.com/watch?v=OYuOKXPJ5PI) link we shared ; check carefully from __2:15 mins__ to get through the license key collection and pasting process to bash cmd.
 
