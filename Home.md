@@ -42,8 +42,17 @@ The solver used to obtain the results shown in the paper:
 Copyright (c) 2022, Gurobi Optimization, LLC
 Available at the [Gurobi Website](https://www.gurobi.com/downloads/)
 
+### Workflow and Reproducing the Results
 
-[System set-up to reproduce the modelling results and run the model](https://github.com/EmiFej/DRB-OSeMOSYS-model/wiki/Setup-to-Run-the-Model)
+- Workflow:
+  
+  Simplified Snakemake Rules:
+  <img src="https://github.com/EmiFej/DRB-OSeMOSYS-model/blob/dev_EL/docs/rulegraph.png" width="700"> 
+
+  DAG:
+  <img src="https://github.com/EmiFej/DRB-OSeMOSYS-model/blob/dev_EL/docs/dag.png" width="700"> 
+
+- [System set-up to reproduce the modelling results and run the model](https://github.com/EmiFej/DRB-OSeMOSYS-model/wiki/Setup-to-Run-the-Model)
 
 # Licence
 The code in the DRB-OSeMOSYS-model is released as free software under the [MIT License](https://opensource.org/license/mit/), see LICENSE.txt. However, different licenses and terms of use may apply to the various input data.
