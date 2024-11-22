@@ -47,9 +47,12 @@ Available at the [Gurobi Website](https://www.gurobi.com/downloads/)
 - Workflow:
   
   Simplified Snakemake Rules:
-  <img src="https://github.com/EmiFej/DRB-OSeMOSYS-model/blob/dev_EL/docs/rulegraph.png" width="700"> 
+
+  <img src="https://github.com/EmiFej/DRB-OSeMOSYS-model/blob/dev_EL/docs/rulegraph.png" width="70"> 
+
 
   DAG:
+
   <img src="https://github.com/EmiFej/DRB-OSeMOSYS-model/blob/dev_EL/docs/dag.png" width="700"> 
 
 - [System set-up to reproduce the modelling results and run the model](https://github.com/EmiFej/DRB-OSeMOSYS-model/wiki/Setup-to-Run-the-Model)
