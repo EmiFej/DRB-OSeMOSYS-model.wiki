@@ -55,6 +55,8 @@ Available at the [Gurobi Website](https://www.gurobi.com/downloads/)
 
   <img src="https://github.com/EmiFej/DRB-OSeMOSYS-model/blob/dev_EL/docs/dag.png" width="700"> 
 
+   For the file relationships, check the [Filegraph](https://github.com/EmiFej/DRB-OSeMOSYS-model/blob/dev_EL/docs/filegraph.png)
+
 - [System set-up to reproduce the modelling results and run the model](https://github.com/EmiFej/DRB-OSeMOSYS-model/wiki/Setup-to-Run-the-Model)
 
 # Licence
